@@ -10,6 +10,12 @@ The main goal is to identify relationships between student characteristics and a
 
 The project uses the Student Performance Factors dataset from Kaggle.
 
+- Author: Lai Nguyen (lainguyn123)
+- License: CC0: Public Domain
+- Original dataset: 6,607 records and 20 columns
+- Cleaned dataset: 6,606 records
+- Source: https://www.kaggle.com/datasets/lainguyn123/student-performance-factors
+
 ## Technologies Used
 
 - Python
@@ -47,7 +53,7 @@ The linear regression model reduced MAE by 54.97% compared to the baseline model
 - analysis.ipynb - Main project notebook.
 - data/ - Original and cleaned datasets.
 - charts/ - Data visualization results.
-- equirements.txt - Python dependencies.
+- requirements.txt - Python dependencies.
 
 ## Author
 
